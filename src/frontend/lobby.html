@@ -1,0 +1,34 @@
+<main id="lobby" class="page">
+  <div class="page-heading">
+    <div>
+      <h1>Flight lobby</h1>
+      <p>Join a game or open a new room.</p>
+    </div>
+    <a class="button" href="/games">+ New game</a>
+  </div>
+
+  <section class="panel lobby-panel" aria-label="Games">
+    <div class="panel-bar">
+      <h2>Games <span class="counter" id="game-count">0</span></h2>
+      <span class="feed-status" id="lobby-status"
+        role="status">Connecting</span>
+    </div>
+    <div id="game-list" class="game-list"></div>
+    <div class="empty" id="empty-lobby">
+      <img src="/assets/asteroid.png" alt="" width="66"
+        height="66">
+      <p>No games listed</p>
+    </div>
+  </section>
+  <template id="game-row-template">
+    <article class="game-row">
+      <div class="game-name">
+        <strong></strong>
+        <small></small>
+      </div>
+      <span class="game-protocol"></span>
+      <a class="button secondary">Join →</a>
+    </article>
+  </template>
+</main>
+<script type="module" src="/assets/lobby.js"></script>

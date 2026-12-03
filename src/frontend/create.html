@@ -1,0 +1,32 @@
+<main id="create" class="page narrow">
+  <a class="back-link" href="/play">← Flight lobby</a>
+  <div class="page-heading">
+    <div>
+      <h1>New game</h1>
+      <p>Choose how the players will connect.</p>
+    </div>
+  </div>
+
+  <form id="create-form" class="panel form-panel">
+    <label class="field">
+      <span>Game name</span>
+      <input name="name" autocomplete="off" placeholder="e.g. Asteroid Run">
+    </label>
+    <fieldset>
+      <legend>Protocol</legend>
+      <div class="protocol-options">
+        <label class="protocol-option">
+          <input name="protocol" type="radio" value="websocket" checked>
+          <span>WebSocket</span>
+        </label>
+        <label class="protocol-option">
+          <input name="protocol" type="radio" value="webtransport">
+          <span>WebTransport</span>
+        </label>
+      </div>
+    </fieldset>
+    <button class="button"
+      type="submit">Create game <span aria-hidden="true">→</span></button>
+  </form>
+</main>
+<script type="module" src="/assets/create.js"></script>

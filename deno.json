@@ -1,0 +1,9 @@
+{
+  "tasks": {
+    "cert": "bash generate-cert.sh",
+    "dev": "deno run --watch --allow-read=. --allow-net --unstable-net main.ts"
+  },
+  "imports": {
+    "@std/assert": "jsr:@std/assert@1"
+  }
+}

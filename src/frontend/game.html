@@ -1,0 +1,61 @@
+<main id="game" class="page game-page">
+  <div id="waiting-view">
+    <a class="back-link" href="/play">← Flight lobby</a>
+    <div class="page-heading game-heading">
+      <div>
+        <h1 id="game-title">Flight room</h1>
+        <p id="room-id"></p>
+      </div>
+      <span class="feed-status" id="player-count">0 / 2 pilots</span>
+    </div>
+    <div class="slots" id="player-slots">
+      <div class="panel slot slot-cyan">
+        <img src="/assets/ship-cyan.png" alt="" width="96"
+          height="96">
+        <span class="slot-label">Cyan</span>
+        <strong id="pilot-0">Waiting for pilot</strong>
+      </div>
+      <div class="panel slot slot-orange">
+        <img src="/assets/ship-orange.png" alt="" width="96"
+          height="96">
+        <span class="slot-label">Orange</span>
+        <strong id="pilot-1">Waiting for pilot</strong>
+      </div>
+    </div>
+    <form id="pilot-form" class="panel pilot-form">
+      <label class="field">
+        <span>Pilot name</span>
+        <input id="pilot-name" name="userName" autocomplete="nickname"
+          placeholder="Enter your name">
+      </label>
+      <button class="button secondary" type="submit">Save</button>
+      <button class="button start-button" id="start-game"
+        type="button">Start game <span aria-hidden="true">▶</span></button>
+    </form>
+  </div>
+
+  <section id="match-view" class="match" aria-label="Asteroid Slalom match"
+    hidden>
+    <div class="match-hud">
+      <div
+        class="hud-pilot cyan"><small id="hud-name-0">Cyan</small><strong id="hud-score-0">0</strong></div>
+      <div
+        class="hud-time"><small id="match-status">Time</small><strong id="match-time">45</strong></div>
+      <div
+        class="hud-pilot orange"><small id="hud-name-1">Orange</small><strong id="hud-score-1">0</strong></div>
+    </div>
+    <div id="arena" class="arena" aria-label="Two ship lanes"></div>
+    <div class="controls" id="controls">
+      <button class="button secondary steer" type="button"
+        data-direction="-1" aria-label="Steer left">←</button>
+      <p>Hold an arrow to steer</p>
+      <button class="button secondary steer" type="button"
+        data-direction="1" aria-label="Steer right">→</button>
+    </div>
+    <div class="finish" id="finish" hidden>
+      <strong id="finish-label">Final score</strong>
+      <a class="text-link" href="/play">Back to lobby →</a>
+    </div>
+  </section>
+</main>
+<script type="module" src="/assets/game.js"></script>
